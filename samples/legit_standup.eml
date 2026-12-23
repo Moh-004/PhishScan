@@ -1,0 +1,19 @@
+From: "Jamie from Acme" <jamie@acme-corp.example>
+Reply-To: jamie@acme-corp.example
+Return-Path: jamie@acme-corp.example
+To: moh@example.com
+Subject: Notes from today's standup
+Date: Wed, 23 Dec 2026 19:04:24 -0000
+Authentication-Results: mx.example.com; spf=pass
+ smtp.mailfrom=acme-corp.example; dkim=pass; dmarc=pass
+ header.from=acme-corp.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hi Moh,
+
+Here are the notes: https://docs.acme-corp.example/standup
+
+Thanks,
+Jamie

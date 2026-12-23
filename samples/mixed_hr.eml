@@ -1,0 +1,22 @@
+From: "HR Team" <hr@company.example>
+To: staff@company.example
+Subject: Please update your payment details
+Date: Wed, 23 Dec 2026 19:04:24 -0000
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============7799903168778659924=="
+
+--===============7799903168778659924==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please review the attached form. Link: https://bit.ly/3xyzform
+
+--===============7799903168778659924==
+Content-Type: application/vnd.ms-word.document.macroEnabled.12
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payroll_form.docm"
+MIME-Version: 1.0
+
+UEtmYWtlLW1hY3JvLWRvYw==
+
+--===============7799903168778659924==--

@@ -1,0 +1,43 @@
+From: "PayPal Service <service@paypal.com>" <billing@paypa1-secure.com>
+Reply-To: recover@mail.ru
+Return-Path: bounce@paypa1-secure.com
+To: victim@example.com
+Subject: Urgent: your account has unusual activity - verify your account
+ within 24 hours
+Date: Wed, 23 Dec 2026 19:04:24 -0000
+Authentication-Results: mx.example.com; spf=fail
+ smtp.mailfrom=paypa1-secure.com; dkim=none; dmarc=fail
+ header.from=paypa1-secure.com
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============0041978683029097165=="
+
+--===============0041978683029097165==
+Content-Type: multipart/alternative;
+ boundary="===============3750766219361754388=="
+
+--===============3750766219361754388==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Your account is suspended. Click here to verify your account immediately.
+
+--===============3750766219361754388==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Your account is <b>suspended</b>.</p><a href=3D"http://198.51.=
+100.23/paypal/verify">https://www.paypal.com/account</a><p>Act now within 24 =
+hours.</p></body></html>
+
+--===============3750766219361754388==--
+
+--===============0041978683029097165==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Invoice_2026.pdf.exe"
+MIME-Version: 1.0
+
+TVpmYWtlLW5vdC1hLXJlYWwtZXhl
+
+--===============0041978683029097165==--
