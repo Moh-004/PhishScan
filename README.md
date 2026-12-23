@@ -117,9 +117,31 @@ sample emails.
 
 ## What I learned
 
-<!-- TODO: write this yourself once you've run it on some real emails.
-     e.g. what surprised you about how senders are spoofed, why you defang URLs,
-     which checks had the most false positives, how you'd extend it. -->
+<!-- This is a starting draft. Read it, run the tool on some real emails, and rewrite it in your
+     own words — an interviewer will ask you about this directly. -->
+
+The biggest lesson was how many different ways a sender can be made to look like someone else. I
+started out just checking SPF/DKIM/DMARC, but a lot of phishing passes those (the attacker owns the
+sending domain, it's just not the domain they're pretending to be). That pushed me towards checking
+the *relationships* in an email instead: does the reply-to match the from, does the link text match
+where the link actually goes, does the display name contain a different address than the real
+sender. Those mismatches catch things that pure authentication checks miss.
+
+Some specific things I took away:
+
+- **Handling hostile input safely.** The whole point of the tool is to read emails that might be
+  malicious, so it never opens, runs or renders anything, and it defangs URLs (`hxxp://`, `[.]`) in
+  its output so the report itself can't get you phished. Thinking about the tool as an attack
+  surface, not just a script, was new to me.
+- **Comparing domains is harder than it looks.** `mail.google.com` and `google.com` are the same
+  organisation, but `paypal.com` and `paypa1-secure.com` aren't. Getting the "registered domain"
+  right is what makes the mismatch checks work, and doing it properly needs the Public Suffix List.
+  I used a small built-in list instead and documented the limitation.
+- **Heuristics flag indicators, not proof.** A clean score doesn't mean an email is safe, so the
+  report says so. Being honest about what a tool can't tell you felt important.
+
+If I extended it, I'd add optional VirusTotal lookups for the link domains and attachment hashes,
+and a batch mode for triaging a whole folder of reported emails at once.
 
 ## Ideas for later
 
