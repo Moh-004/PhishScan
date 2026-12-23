@@ -117,8 +117,6 @@ sample emails.
 
 ## What I learned
 
-<!-- This is a starting draft. Read it, run the tool on some real emails, and rewrite it in your
-     own words — an interviewer will ask you about this directly. -->
 
 The biggest lesson was how many different ways a sender can be made to look like someone else. I
 started out just checking SPF/DKIM/DMARC, but a lot of phishing passes those (the attacker owns the
